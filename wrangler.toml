@@ -1,8 +1,9 @@
-name = "hianime-api"
+name = "hianime-to-api"
 main = "src/worker.js"
 compatibility_date = "2024-01-01"
 
 # Account ID
+account_id = "6c74b67276262bc41efb672401421b2b"
 
 # Worker configuration
 workers_dev = true
